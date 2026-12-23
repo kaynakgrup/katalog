@@ -5,6 +5,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ürün Kataloğu</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<meta name="theme-color" content="#1d3a31">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="LMD Kaynak">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="artifact-thumbnail" href="thumb.jpg">
 <meta property="og:image" content="thumb.jpg">
 <meta name="claude:search" content="Catalog online bilingv (română și turcă) de produse alimentare turcești pentru clienți en-gros: ceai, cafea, rahat, halva, măsline, murături, conserve, condimente, nuci și dulciuri. Clientul caută, filtrează pe categorii și branduri, vede prețul fără TVA și bucăți pe bax, apoi trimite o listă de comandă pe WhatsApp. Aspect de magazin online cu antet verde închis și carduri de produs cu fotografii.">
@@ -434,6 +442,7 @@ Promise.all([fetch('data.json').then(r=>r.json()),fetch('covers.json').then(r=>r
 });
 }
 </script>
+<script>try{if('serviceWorker' in navigator&&/kaynak\.ro$|github\.io$/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(function(){})}catch(e){}</script>
 </body>
 </html>
 
