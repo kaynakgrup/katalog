@@ -370,7 +370,7 @@ function render(){
   for(const p of r.slice(0,page)){
     if(sort==='0'){
       if(VF[cat]&&p._n){if(pg!=='_n')h+=`<h3 class="gh c">${esc(t('soon'))}</h3>`;pg='_n';pc=p.c;h+=card(p);continue}
-      if((!cat||VF[cat])&&p.c!==pc){h+=`<h3 class="gh c">${esc(catName(p.c))}</h3>`;pg=''}
+      if((!cat||VF[cat]&&cat!=='yeni')&&p.c!==pc){h+=`<h3 class="gh c">${esc(catName(p.c))}</h3>`;pg=''}
       if(VF[cat]){pc=p.c;h+=card(p);continue}
       if(p._n){if(pg!=='_n')h+=`<h4 class="gh">${esc(t('soon'))}</h4>`;pc=p.c;pg='_n';h+=card(p);continue}
       if(p.g&&p.g!==pg||(!p.g&&pg)){if(p.g)h+=`<h4 class="gh">${esc(GR[p.g][L==='tr'?1:0])}</h4>`}
